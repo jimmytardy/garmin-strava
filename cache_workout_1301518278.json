@@ -1,0 +1,761 @@
+{
+  "activityId": 20143204229,
+  "exerciseSets": [
+    {
+      "exercises": [
+        {
+          "category": "CARDIO",
+          "name": null,
+          "probability": 99.609375
+        },
+        {
+          "category": "CARDIO",
+          "name": null,
+          "probability": 99.609375
+        },
+        {
+          "category": "CARDIO",
+          "name": null,
+          "probability": 99.609375
+        }
+      ],
+      "duration": 98.007,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T15:43:11.0",
+      "wktStepIndex": 9,
+      "messageIndex": 0
+    },
+    {
+      "exercises": [
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        },
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        },
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 60.0,
+      "repetitionCount": 7,
+      "weight": null,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T15:44:49.0",
+      "wktStepIndex": 1,
+      "messageIndex": 1
+    },
+    {
+      "exercises": [],
+      "duration": 60.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T15:45:49.0",
+      "wktStepIndex": 2,
+      "messageIndex": 2
+    },
+    {
+      "exercises": [
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        },
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        },
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 60.0,
+      "repetitionCount": 3,
+      "weight": null,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T15:46:49.0",
+      "wktStepIndex": 1,
+      "messageIndex": 3
+    },
+    {
+      "exercises": [],
+      "duration": 60.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T15:47:49.0",
+      "wktStepIndex": 2,
+      "messageIndex": 4
+    },
+    {
+      "exercises": [
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        },
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        },
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 60.0,
+      "repetitionCount": 5,
+      "weight": null,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T15:48:49.0",
+      "wktStepIndex": 1,
+      "messageIndex": 5
+    },
+    {
+      "exercises": [],
+      "duration": 60.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T15:49:49.0",
+      "wktStepIndex": 2,
+      "messageIndex": 6
+    },
+    {
+      "exercises": [
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        },
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        },
+        {
+          "category": "PLANK",
+          "name": "_90_DEGREE_STATIC_HOLD",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 60.0,
+      "repetitionCount": 4,
+      "weight": null,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T15:50:49.0",
+      "wktStepIndex": 1,
+      "messageIndex": 7
+    },
+    {
+      "exercises": [],
+      "duration": 60.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T15:51:49.0",
+      "wktStepIndex": 2,
+      "messageIndex": 8
+    },
+    {
+      "exercises": [
+        {
+          "category": "PULL_UP",
+          "name": "PULL_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PULL_UP",
+          "name": "PULL_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PULL_UP",
+          "name": "PULL_UP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 55.134,
+      "repetitionCount": 6,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T15:52:49.0",
+      "wktStepIndex": 4,
+      "messageIndex": 9
+    },
+    {
+      "exercises": [],
+      "duration": 160.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T15:53:44.0",
+      "wktStepIndex": 5,
+      "messageIndex": 10
+    },
+    {
+      "exercises": [
+        {
+          "category": "PULL_UP",
+          "name": "PULL_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PULL_UP",
+          "name": "PULL_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PULL_UP",
+          "name": "PULL_UP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 53.42,
+      "repetitionCount": 6,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T15:56:24.0",
+      "wktStepIndex": 4,
+      "messageIndex": 11
+    },
+    {
+      "exercises": [],
+      "duration": 160.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T15:57:18.0",
+      "wktStepIndex": 5,
+      "messageIndex": 12
+    },
+    {
+      "exercises": [
+        {
+          "category": "PULL_UP",
+          "name": "PULL_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PULL_UP",
+          "name": "PULL_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PULL_UP",
+          "name": "PULL_UP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 62.425,
+      "repetitionCount": 5,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T15:59:58.0",
+      "wktStepIndex": 4,
+      "messageIndex": 13
+    },
+    {
+      "exercises": [],
+      "duration": 160.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:01:00.0",
+      "wktStepIndex": 5,
+      "messageIndex": 14
+    },
+    {
+      "exercises": [
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        },
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        },
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 52.051,
+      "repetitionCount": 10,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:03:40.0",
+      "wktStepIndex": 7,
+      "messageIndex": 15
+    },
+    {
+      "exercises": [],
+      "duration": 150.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:04:32.0",
+      "wktStepIndex": 8,
+      "messageIndex": 16
+    },
+    {
+      "exercises": [
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        },
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        },
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 35.92,
+      "repetitionCount": 9,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:07:02.0",
+      "wktStepIndex": 7,
+      "messageIndex": 17
+    },
+    {
+      "exercises": [],
+      "duration": 150.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:07:38.0",
+      "wktStepIndex": 8,
+      "messageIndex": 18
+    },
+    {
+      "exercises": [
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        },
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        },
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 39.328,
+      "repetitionCount": 8,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:10:08.0",
+      "wktStepIndex": 7,
+      "messageIndex": 19
+    },
+    {
+      "exercises": [],
+      "duration": 150.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:10:47.0",
+      "wktStepIndex": 8,
+      "messageIndex": 20
+    },
+    {
+      "exercises": [
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        },
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        },
+        {
+          "category": "TRICEPS_EXTENSION",
+          "name": "INCLINE_DIP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 43.252,
+      "repetitionCount": 7,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:13:17.0",
+      "wktStepIndex": 7,
+      "messageIndex": 21
+    },
+    {
+      "exercises": [],
+      "duration": 150.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:14:01.0",
+      "wktStepIndex": 8,
+      "messageIndex": 22
+    },
+    {
+      "exercises": [
+        {
+          "category": "PUSH_UP",
+          "name": "PUSH_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PUSH_UP",
+          "name": "PUSH_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PUSH_UP",
+          "name": "PUSH_UP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 43.512,
+      "repetitionCount": 11,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:16:31.0",
+      "wktStepIndex": 10,
+      "messageIndex": 23
+    },
+    {
+      "exercises": [],
+      "duration": 130.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:17:14.0",
+      "wktStepIndex": 11,
+      "messageIndex": 24
+    },
+    {
+      "exercises": [
+        {
+          "category": "PUSH_UP",
+          "name": "PUSH_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PUSH_UP",
+          "name": "PUSH_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PUSH_UP",
+          "name": "PUSH_UP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 31.8,
+      "repetitionCount": 8,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:19:24.0",
+      "wktStepIndex": 10,
+      "messageIndex": 25
+    },
+    {
+      "exercises": [],
+      "duration": 130.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:19:56.0",
+      "wktStepIndex": 11,
+      "messageIndex": 26
+    },
+    {
+      "exercises": [
+        {
+          "category": "PUSH_UP",
+          "name": "PUSH_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PUSH_UP",
+          "name": "PUSH_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PUSH_UP",
+          "name": "PUSH_UP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 30.75,
+      "repetitionCount": 6,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:22:06.0",
+      "wktStepIndex": 10,
+      "messageIndex": 27
+    },
+    {
+      "exercises": [],
+      "duration": 130.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:22:37.0",
+      "wktStepIndex": 11,
+      "messageIndex": 28
+    },
+    {
+      "exercises": [
+        {
+          "category": "PULL_UP",
+          "name": "KIPPING_PULL_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PULL_UP",
+          "name": "KIPPING_PULL_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PULL_UP",
+          "name": "KIPPING_PULL_UP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 47.362,
+      "repetitionCount": 8,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:24:47.0",
+      "wktStepIndex": 13,
+      "messageIndex": 29
+    },
+    {
+      "exercises": [],
+      "duration": 90.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:25:34.0",
+      "wktStepIndex": 14,
+      "messageIndex": 30
+    },
+    {
+      "exercises": [
+        {
+          "category": "PULL_UP",
+          "name": "KIPPING_PULL_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PULL_UP",
+          "name": "KIPPING_PULL_UP",
+          "probability": 99.609375
+        },
+        {
+          "category": "PULL_UP",
+          "name": "KIPPING_PULL_UP",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 50.736,
+      "repetitionCount": 8,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:27:04.0",
+      "wktStepIndex": 13,
+      "messageIndex": 31
+    },
+    {
+      "exercises": [],
+      "duration": 90.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:27:55.0",
+      "wktStepIndex": 14,
+      "messageIndex": 32
+    },
+    {
+      "exercises": [
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        },
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        },
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 20.0,
+      "repetitionCount": 0,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:29:25.0",
+      "wktStepIndex": 16,
+      "messageIndex": 33
+    },
+    {
+      "exercises": [],
+      "duration": 90.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:29:45.0",
+      "wktStepIndex": 17,
+      "messageIndex": 34
+    },
+    {
+      "exercises": [
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        },
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        },
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 20.0,
+      "repetitionCount": 0,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:31:15.0",
+      "wktStepIndex": 16,
+      "messageIndex": 35
+    },
+    {
+      "exercises": [],
+      "duration": 90.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:31:35.0",
+      "wktStepIndex": 17,
+      "messageIndex": 36
+    },
+    {
+      "exercises": [
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        },
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        },
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 20.0,
+      "repetitionCount": 0,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:33:05.0",
+      "wktStepIndex": 16,
+      "messageIndex": 37
+    },
+    {
+      "exercises": [],
+      "duration": 90.0,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:33:25.0",
+      "wktStepIndex": 17,
+      "messageIndex": 38
+    },
+    {
+      "exercises": [
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        },
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        },
+        {
+          "category": "CORE",
+          "name": "L_SIT",
+          "probability": 99.609375
+        }
+      ],
+      "duration": 20.0,
+      "repetitionCount": 0,
+      "weight": 0.0,
+      "setType": "ACTIVE",
+      "startTime": "2025-08-22T16:34:55.0",
+      "wktStepIndex": 16,
+      "messageIndex": 39
+    },
+    {
+      "exercises": [],
+      "duration": 5.167,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:35:15.0",
+      "wktStepIndex": 17,
+      "messageIndex": 40
+    },
+    {
+      "exercises": [],
+      "duration": 14.66,
+      "repetitionCount": null,
+      "weight": null,
+      "setType": "REST",
+      "startTime": "2025-08-22T16:35:20.0",
+      "wktStepIndex": null,
+      "messageIndex": 41
+    }
+  ]
+}
